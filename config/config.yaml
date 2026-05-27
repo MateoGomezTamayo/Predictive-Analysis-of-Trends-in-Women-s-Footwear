@@ -1,0 +1,110 @@
+project:
+  name: "Predictive Analysis of Trends in Women's Footwear"
+  version: "1.0.0"
+  methodology: "IBM / John Rollins Data Science Methodology"
+
+# ── Target Market ─────────────────────────────────────────────────────────────
+market:
+  geo: "CO"                     # ISO country code
+  currency: "COP"
+  language: "es"
+
+# ── Google Trends Settings ────────────────────────────────────────────────────
+google_trends:
+  timeframe: "today 12-m"
+  geo: "CO"
+  keywords:
+    silhouettes:
+      - "tacones"
+      - "mules"
+      - "suecos"
+      - "stilettos"
+      - "plataformas"
+      - "botas"
+      - "botines"
+      - "sandalias"
+      - "sneakers mujer"
+      - "mocasines"
+    attributes:
+      - "zapatos punta cuadrada"
+      - "zapatos punta fina"
+      - "tacón kitten"
+      - "suela gruesa"
+      - "zapatos tejido"
+      - "zapatos charol"
+  batch_size: 5                 # pytrends max keywords per request
+  sleep_seconds: 1.0            # throttle between API calls
+
+# ── Shopify Scraping Settings ─────────────────────────────────────────────────
+shopify:
+  endpoint_template: "https://{store}/products.json"
+  page_size: 250
+  request_timeout: 30
+  retry_attempts: 3
+  retry_backoff: 2.0
+
+# ── Silhouette Token Mapping (normalization dictionary) ───────────────────────
+silhouette_map:
+  zueco: mule
+  sueco: mule
+  mule: mule
+  sandalia: sandal
+  sandal: sandal
+  bota: boot
+  boot: boot
+  botín: ankle_boot
+  botines: ankle_boot
+  ankle_boot: ankle_boot
+  stiletto: stiletto
+  tacón: heel
+  heel: heel
+  plataforma: platform
+  platform: platform
+  sneaker: sneaker
+  tenis: sneaker
+  mocasín: loafer
+  loafer: loafer
+
+# ── Feature Engineering ───────────────────────────────────────────────────────
+features:
+  lag_weeks: [1, 2, 4, 8]        # Rolling lag features for time series
+  rolling_windows: [4, 8, 12]    # Rolling mean/std windows (weeks)
+  forecast_horizon_weeks: 8      # How far ahead to forecast
+
+# ── Clustering (K-Means) ──────────────────────────────────────────────────────
+clustering:
+  algorithm: "kmeans"
+  k_range: [3, 12]               # Grid search range for optimal k
+  random_state: 42
+
+# ── Forecasting Model ─────────────────────────────────────────────────────────
+forecasting:
+  primary_model: "prophet"       # options: prophet | lstm
+  prophet:
+    seasonality_mode: "multiplicative"
+    yearly_seasonality: true
+    weekly_seasonality: true
+    changepoint_prior_scale: 0.05
+  lstm:
+    look_back: 12                # weeks of input sequence
+    units: [64, 32]
+    dropout: 0.2
+    epochs: 100
+    batch_size: 16
+
+# ── Evaluation Thresholds ─────────────────────────────────────────────────────
+evaluation:
+  forecast_accuracy_target: 0.80   # ≥80% top-5 silhouette match rate
+  dead_stock_reduction_target: 0.15 # ≥15% reduction first cycle
+  lead_time_weeks_target: 3         # ≥3 weeks competitive advantage
+
+# ── Paths ─────────────────────────────────────────────────────────────────────
+paths:
+  raw_intent: "data/raw/intent_signals"
+  raw_market: "data/raw/market_signals"
+  raw_retail: "data/raw/retail_reality"
+  processed_features: "data/processed/features"
+  processed_engineered: "data/processed/engineered"
+  external: "data/external"
+  reports_figures: "reports/figures"
+  models: "models"

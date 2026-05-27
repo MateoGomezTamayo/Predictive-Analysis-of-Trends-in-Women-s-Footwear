@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Data files (never commit raw or processed data)
+data/raw/*
+!data/raw/market_signals/
+data/raw/market_signals/*
+!data/raw/market_signals/silhouette_catalog.json
+data/processed/
+data/external/
+*.csv
+*.parquet
+*.json
+!config/*.json
+!data/raw/market_signals/silhouette_catalog.json
+
+# Model artifacts (trained binary files — not source code)
+/models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Kaggle credentials
+kaggle.json
+~/.kaggle/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE artifacts
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Reports (keep structure, ignore generated figures)
+reports/figures/*.png
+reports/figures/*.svg
+reports/figures/*.pdf

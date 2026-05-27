@@ -1,0 +1,107 @@
+{
+  "heel": {
+    "silhouette": "heel",
+    "title": "ALEXI FAUX FUR TAN",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_ALEXI-F_TAN.jpg?v=1756909491",
+    "product_url": "https://stevemadden.com/products/alexi-f-tan"
+  },
+  "flat": {
+    "silhouette": "flat",
+    "title": "GROVE RHINESTONES FLAT & PEACH BAG BUNDLE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/SM_2026_Q2_MATCHBACKS_12_BPEACH_J_TAN_TRACIE_J_TAN_GROVE_TAN_RHINESTONES_0791_b25a853d-daf2-4fb7-8721-e36eda4d7546.jpg?v=1778103622",
+    "product_url": "https://stevemadden.com/products/grove-rhinestones-flat-peach-bag-bundle"
+  },
+  "sandal": {
+    "silhouette": "sandal",
+    "title": "SUNKISSED SANDAL AND TULUM BAG BUNDLE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/SM_2026_Q2_MATCHBACKS_07_BPALOMAA_PINK_MULTI_MONTGOMERY_PINK_MULTI_SUNKISSED_PINK_MULTI_0679_7f6cca0a-9621-484a-8e41-02e2c85702b6.jpg?v=1778103234",
+    "product_url": "https://stevemadden.com/products/sunkissed-sandal-and-tulum-bag-bundle"
+  },
+  "loafer": {
+    "silhouette": "loafer",
+    "title": "MELODY FLAT & SUNOVA BAG BUNDLE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/SM_2026_Q2_MATCHBACKS_15_MELODY_BROWN_RAFFIA_BSUNOVA_BROWN_RAFFIA_0119_e745cdb4-ec99-4006-8014-17b12530e3db.jpg?v=1778006641",
+    "product_url": "https://stevemadden.com/products/melody-flat-sunova-bag-bundle"
+  },
+  "ankle_boot": {
+    "silhouette": "ankle_boot",
+    "title": "RUBEN BOOT & AUTUMN FRINGE BAG BUNDLE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_HANDBAGS_BAUTUMN_CHOCOLATE_1437.jpg?v=1774881174",
+    "product_url": "https://stevemadden.com/products/ruben-boot-autumn-fringe-bag-bundle"
+  },
+  "sneaker": {
+    "silhouette": "sneaker",
+    "title": "THORNE BAG BLACK",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_HANDBAGS_DT626375_BLACK_01.jpg?v=1770158704",
+    "product_url": "https://stevemadden.com/products/dt626375-black"
+  },
+  "oxford": {
+    "silhouette": "oxford",
+    "title": "Emelio",
+    "store": "aldoshoes.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0911/8842/9099/files/product_14290656_emelio_brown_220-001-043_main_sq_gy.jpg?v=1759464488",
+    "product_url": "https://aldoshoes.com/products/emelio-cognac"
+  },
+  "knee_boot": {
+    "silhouette": "knee_boot",
+    "title": "Tanerdee",
+    "store": "aldoshoes.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0911/8842/9099/files/product_13838053_tanerdee_black_001-002-043_main_sq_gy.jpg?v=1755808183",
+    "product_url": "https://aldoshoes.com/products/tanerdee-black"
+  },
+  "mule": {
+    "silhouette": "mule",
+    "title": "HARLAH FLATS LEOPARD MULTI CALF HAIR",
+    "store": "dolcevita.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0037/3807/5202/files/DOLCEVITA-FLATS_HARLAH_LEOPARDMULTICALFHAIR-02.jpg?v=1747071735",
+    "product_url": "https://dolcevita.com/products/harlah-flats-leopard-multi-calf-hair"
+  },
+  "platform": {
+    "silhouette": "platform",
+    "title": "REYES BALLET FLATS BLACK LEATHER - re:vita",
+    "store": "dolcevita.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0037/3807/5202/products/DOLCEVITA-FLATS_REYES_BLACKLEATHER-02_c79f9024-f199-4c99-b848-2a9f7cb9bb03.jpg?v=1690407826",
+    "product_url": "https://dolcevita.com/products/reyes-ballet-flats-black-leather-re-vita"
+  },
+  "wedge": {
+    "silhouette": "wedge",
+    "title": "DILION WEDGES DARK SADDLE NUBUCK",
+    "store": "dolcevita.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0037/3807/5202/files/DOLCEVITA-HEELS_DILION_DARKSADDLENUBUCK-02.jpg?v=1736784041",
+    "product_url": "https://dolcevita.com/products/dilion-wedges-dark-saddle-nubuck"
+  },
+  "bootie": {
+    "silhouette": "bootie",
+    "title": "RUBEN BOOT & AUTUMN FRINGE BAG BUNDLE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_HANDBAGS_BAUTUMN_CHOCOLATE_1437.jpg?v=1774881174",
+    "product_url": "https://stevemadden.com/products/ruben-boot-autumn-fringe-bag-bundle"
+  },
+  "espadrille": {
+    "silhouette": "espadrille",
+    "title": "CAYDENN OFF-WHITE",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_MENS_CAYDENN_TOBACCO-SUEDE_89dcfee9-e2fe-4e6b-80e1-2ab11ea3107e.jpg?v=1744808716",
+    "product_url": "https://stevemadden.com/products/caydenn-off-white"
+  },
+  "over_knee_boot": {
+    "silhouette": "over_knee_boot",
+    "title": "LANCASTER BLACK LEATHER",
+    "store": "stevemadden.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_LANCASTER_BLACK-LEATHER_01.jpg?v=1764967743",
+    "product_url": "https://stevemadden.com/products/lancaster-black-leather"
+  },
+  "slide": {
+    "silhouette": "slide",
+    "title": "Lapis Cream Buckle Slider Sandals",
+    "store": "publicdesire.com",
+    "image_url": "https://cdn.shopify.com/s/files/1/0270/6584/3821/files/LAPISCREAM-1_4eeb60ba-9d2e-4917-b887-395398f47e04.jpg?v=1751969262",
+    "product_url": "https://publicdesire.com/products/lapis-cream-pu-buckle-detail-double-strap-slider-sandals"
+  }
+}
